@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Route Vault</title>
+  <link rel="stylesheet" href="mainforge.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <a href="homebase.html">Home</a>
+  <a href="routesvault.html">Routes</a>
+
+  <a href="legendscroll.html">Legends</a>
+  <a href="teamcode.html">Culture</a>
+  <a href="rankings.html">GOAT</a>
+</nav>
+
+<header class="pageHeader">
+  <h1>Route Vault</h1>
+  <p>Every great idea started with "this should only be 4 miles."</p>
+</header>
+
+<div class="carousel">
+  <button onclick="prevRun()">⬅</button>
+
+  <div class="runCard">
+    <img id="runImage" src="routepics/placeholder.jpg" alt="Run Image">
+  </div>
+
+  <button onclick="nextRun()">➡</button>
+</div>
+
+<section class="card">
+  <h2 id="runTitle">Run Name</h2>
+  <p id="runDescription">Run Description</p>
+  <a id="runLink" class="coolButton" href="#" target="_blank">View Route Map</a>
+</section>
+
+<script src="routeengine.js"></script>
+</body>
+</html>
